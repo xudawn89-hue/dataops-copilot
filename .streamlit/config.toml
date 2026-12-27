@@ -1,0 +1,8 @@
+[server]
+# Avoid the first-run "Welcome to Streamlit / Email:" prompt, which tries to
+# write ~/.streamlit/credentials.toml. On some Windows setups that home
+# directory is not writable. Config in the project directory is enough.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

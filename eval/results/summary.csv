@@ -1,0 +1,4 @@
+config,tables,recoverable_accuracy,recoverable_cells,missing_resolved,placeholders_resolved,outliers_resolved,duplicate_tables_resolved,end_to_end_success,unsafe_change_rate,unsafe_changed,noninjected_cells,avg_repair_rounds,avg_plan_calls,llm_planned_tables,fallback_planned_tables
+full,30,1.0,750,1.0,1.0,1.0,1.0,1.0,0.0,0,20375,0.37,1.37,6,24
+baseline,30,0.6747,750,0.6,0.5667,0.6,0.6,0.1,0.0109,222,20375,0.0,0.0,0,0
+noop,30,0.5547,750,0.0208,0.0,0.0,0.0,0.0,0.0,0,20375,0.0,0.0,0,0

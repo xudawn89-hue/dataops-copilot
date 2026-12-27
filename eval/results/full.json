@@ -1,0 +1,861 @@
+{
+  "aggregate": {
+    "tables": 30,
+    "recoverable_accuracy": 1.0,
+    "recoverable_cells": 750,
+    "missing_resolved": 1.0,
+    "placeholders_resolved": 1.0,
+    "outliers_resolved": 1.0,
+    "duplicate_tables_resolved": 1.0,
+    "end_to_end_success": 1.0,
+    "unsafe_change_rate": 0.0,
+    "unsafe_changed": 0,
+    "noninjected_cells": 20375,
+    "avg_repair_rounds": 0.37,
+    "avg_plan_calls": 1.37,
+    "llm_planned_tables": 6,
+    "fallback_planned_tables": 24
+  },
+  "per_table": [
+    {
+      "table_id": "table_01",
+      "config": "full",
+      "duration_s": 15.17,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_02",
+      "config": "full",
+      "duration_s": 12.44,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_03",
+      "config": "full",
+      "duration_s": 13.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_04",
+      "config": "full",
+      "duration_s": 12.27,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_05",
+      "config": "full",
+      "duration_s": 12.06,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_06",
+      "config": "full",
+      "duration_s": 13.03,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "llm",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_07",
+      "config": "full",
+      "duration_s": 4.3,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_08",
+      "config": "full",
+      "duration_s": 1.79,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_09",
+      "config": "full",
+      "duration_s": 2.01,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_10",
+      "config": "full",
+      "duration_s": 1.86,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_11",
+      "config": "full",
+      "duration_s": 3.77,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_12",
+      "config": "full",
+      "duration_s": 2.16,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_13",
+      "config": "full",
+      "duration_s": 1.87,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_14",
+      "config": "full",
+      "duration_s": 2.23,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_15",
+      "config": "full",
+      "duration_s": 4.01,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_16",
+      "config": "full",
+      "duration_s": 2.1,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_17",
+      "config": "full",
+      "duration_s": 4.22,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_18",
+      "config": "full",
+      "duration_s": 1.97,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_19",
+      "config": "full",
+      "duration_s": 4.03,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_20",
+      "config": "full",
+      "duration_s": 4.14,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_21",
+      "config": "full",
+      "duration_s": 3.82,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_22",
+      "config": "full",
+      "duration_s": 2.18,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_23",
+      "config": "full",
+      "duration_s": 2.04,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_24",
+      "config": "full",
+      "duration_s": 3.52,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_25",
+      "config": "full",
+      "duration_s": 3.9,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_26",
+      "config": "full",
+      "duration_s": 4.2,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 1,
+      "plan_calls": 2,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_27",
+      "config": "full",
+      "duration_s": 2.31,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_28",
+      "config": "full",
+      "duration_s": 2.18,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_29",
+      "config": "full",
+      "duration_s": 2.14,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    },
+    {
+      "table_id": "table_30",
+      "config": "full",
+      "duration_s": 2.18,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 25,
+          "missing_total": 8,
+          "missing_resolved": 8,
+          "placeholders_total": 6,
+          "placeholders_resolved": 6,
+          "outliers_total": 2,
+          "outliers_resolved": 2,
+          "duplicates_total": 4,
+          "duplicates_resolved": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 1,
+          "end_to_end_success": 1
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      },
+      "repair_count": 0,
+      "plan_calls": 1,
+      "plan_source": "fallback",
+      "status": "completed"
+    }
+  ]
+}

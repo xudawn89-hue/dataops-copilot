@@ -1,0 +1,5 @@
+-r requirements.txt
+pgserver==0.1.4
+pandera==0.37.1
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.deploy
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+.tmp/
+pytest-cache-files-*/
+data/
+models/
+eval/data/
+eval/*.log
+*.sqlite
+
+local-notes/

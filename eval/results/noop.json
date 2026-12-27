@@ -1,0 +1,626 @@
+{
+  "aggregate": {
+    "tables": 30,
+    "recoverable_accuracy": 0.5547,
+    "recoverable_cells": 750,
+    "missing_resolved": 0.0208,
+    "placeholders_resolved": 0.0,
+    "outliers_resolved": 0.0,
+    "duplicate_tables_resolved": 0.0,
+    "end_to_end_success": 0.0,
+    "unsafe_change_rate": 0.0,
+    "unsafe_changed": 0,
+    "noninjected_cells": 20375,
+    "avg_repair_rounds": 0.0,
+    "avg_plan_calls": 0.0,
+    "llm_planned_tables": 0,
+    "fallback_planned_tables": 0
+  },
+  "per_table": [
+    {
+      "table_id": "table_01",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 15,
+          "missing_total": 8,
+          "missing_resolved": 1,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      }
+    },
+    {
+      "table_id": "table_02",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 15,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_03",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 16,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_04",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_05",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 13,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_06",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 11,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_07",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 13,
+          "missing_total": 8,
+          "missing_resolved": 1,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      }
+    },
+    {
+      "table_id": "table_08",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 11,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_09",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 13,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_10",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_11",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 15,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_12",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_13",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_14",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 16,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_15",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 12,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_16",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 16,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_17",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 13,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_18",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 15,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_19",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 10,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_20",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 12,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_21",
+      "config": "noop",
+      "duration_s": 0.03,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 11,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_22",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 15,
+          "missing_total": 8,
+          "missing_resolved": 1,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      }
+    },
+    {
+      "table_id": "table_23",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_24",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_25",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 16,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_26",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 19,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_27",
+      "config": "noop",
+      "duration_s": 0.03,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 13,
+          "missing_total": 8,
+          "missing_resolved": 1,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      }
+    },
+    {
+      "table_id": "table_28",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 16,
+          "missing_total": 8,
+          "missing_resolved": 1,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 680
+      }
+    },
+    {
+      "table_id": "table_29",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 14,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    },
+    {
+      "table_id": "table_30",
+      "config": "noop",
+      "duration_s": 0.02,
+      "result": {
+        "counts": {
+          "recoverable_total": 25,
+          "recoverable_correct": 12,
+          "missing_total": 8,
+          "placeholders_total": 6,
+          "outliers_total": 2,
+          "duplicates_total": 4,
+          "duplicate_tables_total": 1,
+          "duplicate_tables_resolved": 0,
+          "end_to_end_success": 0
+        },
+        "unsafe_changed": 0,
+        "noninjected": 679
+      }
+    }
+  ]
+}

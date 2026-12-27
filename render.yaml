@@ -1,0 +1,76 @@
+databases:
+  - name: dataops-db
+    databaseName: dataops
+    user: dataops
+    plan: free
+    region: singapore
+
+services:
+  - type: web
+    name: dataops-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile.api
+    dockerContext: .
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: dataops-db
+          property: connectionString
+      - key: LLM_BASE_URL
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: qwen-plus
+      - key: BETA_ACCESS_CODE
+        sync: false
+      - key: ALLOW_AUTO_APPROVE
+        value: "0"
+      - key: RATE_LIMIT_ENABLED
+        value: "1"
+      - key: RATE_LIMIT_RUNS_PER_HOUR
+        value: "20"
+      - key: RATE_LIMIT_UPLOADS_PER_HOUR
+        value: "20"
+      - key: MAX_UPLOAD_BYTES
+        value: "3145728"
+      - key: MAX_ROWS
+        value: "2000"
+      - key: MAX_COLS
+        value: "50"
+      - key: MAX_PREVIEW_ROWS
+        value: "500"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: ENABLE_SEMANTIC_SAMPLING
+        value: "0"
+      - key: SEMANTIC_MAX_ROWS
+        value: "2000"
+      - key: FALLBACK_ON_TRUNCATION
+        value: "1"
+      - key: PAGED_PLANNING
+        value: "1"
+      - key: PLAN_PAGE_COLUMNS
+        value: "20"
+      - key: MAX_PLAN_PAGES
+        value: "2"
+
+  - type: web
+    name: dataops-ui
+    runtime: docker
+    dockerfilePath: ./Dockerfile.ui
+    dockerContext: .
+    plan: free
+    region: singapore
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
+    envVars:
+      - key: API_URL
+        fromService:
+          type: web
+          name: dataops-api
+          property: host
