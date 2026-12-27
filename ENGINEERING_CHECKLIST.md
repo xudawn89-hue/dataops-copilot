@@ -8,7 +8,7 @@
 
 - CSV / Parquet / XLSX 单表清洗；
 - 10 个白名单动作；
-- LangGraph 9 节点工作流；
+- LangGraph 工作流（9 节点主流程 + 可选 semantic_review）。
 - 人工审批、checkpoint、修复循环；
 - PostgreSQL 元数据/状态/审计/artifact；
 - 结果预览与 CSV / XLSX / Parquet 下载；

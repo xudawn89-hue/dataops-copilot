@@ -11,7 +11,7 @@
 ## 功能
 
 - 单表清洗：CSV / Parquet / XLSX 上传，CSV / XLSX / Parquet 导出。
-- 9 节点 LangGraph 工作流：ingest → profile → diagnose → plan → approve → execute → validate → repair → report。
+- 9 节点主流程 + 可选 semantic_review：ingest → profile → diagnose → semantic_review(可选) → plan → approve → execute → validate → repair → report。
 - 白名单动作：10 个受控清洗动作，动作名、参数和风险等级由注册表校验。
 - 人在回路：计划执行前需人工批准；修复后的计划再次审批。
 - 独立校验与修复：validator 重新检查完整数据；失败最多修复 2 轮。
